@@ -31,9 +31,9 @@ zkui is a GUI client of [Apache ZooKeeper](http://zookeeper.apache.org/) impleme
         
 * Kazoo package.
 
-> Kazoo is a pure Python3 implemented ZooKeeper client.
+    Kazoo is a pure Python3 implemented ZooKeeper client.
 
-> Install this package with this command: **python3 -m pip install kazoo**
+    Install this package with this command: **python3 -m pip install kazoo**
 
 # run zkui
 Start zkui with this command:  **python3 ./zkui.py**
