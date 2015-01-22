@@ -25,9 +25,9 @@ zkui is a GUI client of [Apache ZooKeeper](http://zookeeper.apache.org/) impleme
 
 * PyQt5 package. 
 
-> We use PyQt5 to draw the native window and use its QWebkit to render all the gui component inside the window. 
+    We use PyQt5 to draw the native window and use its QWebkit to render all the gui component inside the window. 
 
-> Install this package with this command:  **python3 -m pip install pyqt5**
+    Install this package with this command:  **python3 -m pip install pyqt5**
         
 * Kazoo package.
 
