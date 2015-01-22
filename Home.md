@@ -3,16 +3,16 @@ zkui is a GUI client of [Apache ZooKeeper](http://zookeeper.apache.org/) impleme
 
 [here are some snapshots](https://github.com/echoma/zkui/wiki/Snapshots)
 
-#features
+# Features
 * Browse the ZooKeeper node tree, edit the node's data.
 * Copy a node to new path recursively.
 * Export / Import between node and your local storage recursively.
 * Delete node and its children  recursively.
 
-#features not supported yet
+# Features not supported yet
 * ACL is not supported yet, zkui can only use "world" currentlly.
 
-# requirement
+# Requirement
 
 ### 1. Operating System
 * I only test and use zkui on my Ubuntu Linux 14.04 X64 PC.
@@ -35,7 +35,7 @@ zkui is a GUI client of [Apache ZooKeeper](http://zookeeper.apache.org/) impleme
 
     Install this package with this command: **python3 -m pip install kazoo**
 
-# run zkui
+# Run zkui
 Start zkui with this command:  **python3 ./zkui.py**
 
 The UI is composed with three parts:
