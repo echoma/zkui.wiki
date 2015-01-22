@@ -1,4 +1,3 @@
-Welcome to the zkui wiki!
 # zkui
 zkui is a GUI client of [Apache ZooKeeper](http://zookeeper.apache.org/) implemented with Python3 + Qt5 + HTML5.
 
