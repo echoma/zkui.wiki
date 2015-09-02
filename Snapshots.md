@@ -8,7 +8,7 @@
 
 
 *The "Create Child Dialog" on XUbuntu 15.04:*
-![Create Child Dialog](./snapshot_20150122/02_create_child.JPG)
+![Create Child Dialog](./snapshot_20150122/02_create_child_xubuntu.JPG)
 
 
 *The "Edit Node Data Dialog" on Ubuntu 14.04:*
