@@ -1,34 +1,31 @@
-# The Main Window
 
+*The "Login Window" on MS Windows 7:*
+![The Main Window](./snapshot_20150122/00_login.JPG)
+
+
+*The "Main Window" on Ubuntu 14.04:*
 ![The Main Window](./snapshot_20150122/01_main.JPG)
 
 
-
-# Create Child Dialog
-
+*The "Create Child Dialog" on XUbuntu 15.04:*
 ![Create Child Dialog](./snapshot_20150122/02_create_child.JPG)
 
 
-# Dialog: Edit Node Data
-
+*The "Edit Node Data Dialog" on Ubuntu 14.04:*
 ![Edit Node Data Dialog](./snapshot_20150122/03_edit_node_data.JPG)
 
 
-# Dialog: Export To Local Storage
-
+*The "Export To Local Storage Dialog" on Ubuntu 14.04:*
 ![Export To Local Storage Dialog](./snapshot_20150122/04_export_to_local_storage.JPG)
 
 
-# Dialog: Copy To Another Path
-
+*The "Copy To Another Path" on Ubuntu 14.04:*
 ![Copy To Another Path](./snapshot_20150122/05_copy_to_another_path.JPG)
 
 
-# Dialog: Edit Node's ACL List
-
+*The "Edit Node's ACL List" on Ubuntu 14.04:*
 ![Edit Node ACL](./snapshot_20150122/06_edit_node_acl.JPG)
 
 
-# Dialog: Configure Default ACL for node creation
-
+*The "Configure Default ACL for node creation" on Ubuntu 14.04:*
 ![Default ACL configuration](./snapshot_20150122/07_default_acl.JPG)
