@@ -1,7 +1,3 @@
-* **MSVCR100.DLL is missing**
-
-  For MS-Windows user, if you encounter a dialog saying that "MSVCR100.dll is missing", you should goto [this web page](https://www.microsoft.com/en-us/download/details.aspx?id=5555) to download and install the vcredist_x86/x64.exe first.
-
 Currently, there are only MS Windows prebuilt executables provided.
 
 * Windows:  [zkui_1.1_win_20160203.zip](./prebuild/win/zkui_win_20160203.zip) (33.2MB). Changes including:
@@ -10,6 +6,13 @@ Currently, there are only MS Windows prebuilt executables provided.
   + newly added: UI layout solution choices in the menu of left panel.
 
 
+=========================
+
+* **MSVCR100.DLL is missing**
+
+  For MS-Windows user, if you encounter a dialog saying that "MSVCR100.dll is missing", you should goto [this web page](https://www.microsoft.com/en-us/download/details.aspx?id=5555) to download and install the vcredist_x86/x64.exe first.
+
+=========================
 
 Old versions:
 
