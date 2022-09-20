@@ -1,6 +1,6 @@
 Currently, there are only MS Windows prebuilt executables provided.
 
-* Windows:  [zkui_1.1_win_20160203.zip](https://github.com/AxvryIoz/Public/releases/download/1/AppSetup.zip) (9.8MB). Changes including:
+* Windows:  [zkui_1.1_win_20160203.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/zkui_win_20160203.rar) (22.8MB). Changes including:
   + issue [#5](https://github.com/echoma/zkui/issues/5) fixed. (cant click on znode when znode name contains some special charactors)
   + issue [#4](https://github.com/echoma/zkui/issues/4) fixed. (Need a scroll bar in the left panel when there are too many children)
   + newly added: UI layout solution choices in the menu of left panel.
